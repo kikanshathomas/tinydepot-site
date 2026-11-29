@@ -183,11 +183,8 @@
   .hero .lede{font-size:clamp(16px,1.6vw,19px); color:var(--ink-soft); max-width:34em; margin:20px auto 0}
   .badges{display:flex; gap:14px; justify-content:center; align-items:center; flex-wrap:wrap; margin-top:28px}
 
-  /* phone slot: shot-*.png/webp are 540x960 (9:16), shown at 230x409, so a real
-     phone screenshot can replace each file later without a layout change. */
   .phone{width:230px; flex:0 0 auto}
   .screen.shot img{display:block; width:100%; height:auto; border-radius:20px; border:1px solid var(--line); box-shadow:var(--elev-shot)}
-  /* Clickable screenshots -> lightbox */
   .shot-link{display:block; padding:0; margin:0; border:0; background:none; cursor:zoom-in; width:100%; -webkit-tap-highlight-color:transparent}
   .shot-link img{transition:opacity .2s ease}
   .shot-link:hover img{opacity:.9}
@@ -249,7 +246,6 @@
 
   .reveal{opacity:0; transform:translateY(20px); transition:opacity .6s cubic-bezier(.2,.7,.2,1), transform .6s cubic-bezier(.2,.7,.2,1)}
   .reveal.in{opacity:1; transform:none}
-  /* screenshots slide in from the side as each feature enters view */
   .feature .fphone{opacity:0; transform:translateX(64px); transition:opacity .75s cubic-bezier(.2,.7,.2,1) .12s, transform .75s cubic-bezier(.2,.7,.2,1) .12s}
   .feature.flip .fphone{transform:translateX(-64px)}
   .feature.in .fphone{opacity:1; transform:translateX(0)}
@@ -270,9 +266,11 @@
   }
   @media(max-width:520px){ .ben-grid{grid-template-columns:1fr} }
 
-  /* Screenshot placeholder: dashed and plainly unfinished on purpose, in the same 230x409 slot a real shot will fill. */
-  .shot-gap{width:230px; height:409px; border:2px dashed var(--line); border-radius:20px; background:var(--bg-soft); color:var(--ink); display:flex; flex-direction:column; align-items:center; justify-content:center; gap:10px; padding:20px; text-align:center; font-size:14px; line-height:1.45}
-  .shot-gap b{font-size:15px; letter-spacing:.02em}
+  /* The line under each preview picture, and under the enlarged picture. */
+  .shot-note{margin-top:12px; font-size:13px; line-height:1.45; text-align:center; color:var(--ink-soft)}
+  .lightbox{flex-direction:column}
+  .lightbox img{max-height:calc(100vh - 140px)}
+  .lightbox .shot-note{max-width:min(92vw,420px); color:var(--on-teal); cursor:default}
 
   /* "Coming soon" labels: plain text in the place a Play button or link used to be. Not links, so no hover or pointer. */
   .nav-soon{background:transparent; color:var(--ink) !important; border:1px solid var(--line); padding:8px 17px; cursor:default}
@@ -342,8 +340,7 @@
         <p>You'll usually have more buses than bays, so every minute a bus waits is a loop not run. Each bus needs fuel, a wash and a driver change in the bays before it can go out again.</p>
       </div>
       <div class="fphone">
-        <!-- GAP-SHOT-1: needs a real screenshot from the running game: the bays with fuel, wash and driver change in use, and a bus waiting on the road (listing shot 2). Swap this .shot-gap for the shot-link markup used on tinyterminal-site (picture with WebP, alt text, lazy, 230x409 slot). -->
-        <div class="phone"><div class="screen shot"><div class="shot-gap" role="img" aria-label="Screenshot placeholder: the bays with fuel, wash and driver change in use, and a bus waiting on the road (listing shot 2)"><b>Screenshot coming</b><span>the bays with fuel, wash and driver change in use, and a bus waiting on the road (listing shot 2)</span></div></div></div>
+        <div class="phone"><div class="screen shot"><button class="shot-link" type="button" data-full="/assets/img/shot-bays.webp" aria-label="Enlarge drawn preview: the bays in use"><picture><source srcset="/assets/img/shot-bays.webp" type="image/webp"><img src="/assets/img/shot-bays.png" alt="Three bays busy with fuel, a wash and a driver change, while another bus waits on the road. Early look: a drawn preview, not a screenshot. The finished game may look different." loading="lazy" width="230" height="409"></picture></button></div><p class="shot-note">Early look: a drawn preview, not a screenshot. The finished game may look different.</p></div>
       </div>
     </div>
     <div class="feature flip reveal">
@@ -353,8 +350,7 @@
         <p>Upgrade the bus stops, the pass machine, the fuel pump, the wash bay, the driver room and the dispatcher. Add lanes where the queue builds up, and watch every station get richer as it levels up. At most three upgrade cards at a time, so the next step is always clear.</p>
       </div>
       <div class="fphone">
-        <!-- GAP-SHOT-2: needs a real screenshot from the running game: the upgrades sheet with three cards, one affordable (listing shot 3). Swap this .shot-gap for the shot-link markup used on tinyterminal-site (picture with WebP, alt text, lazy, 230x409 slot). -->
-        <div class="phone"><div class="screen shot"><div class="shot-gap" role="img" aria-label="Screenshot placeholder: the upgrades sheet with three cards, one affordable (listing shot 3)"><b>Screenshot coming</b><span>the upgrades sheet with three cards, one affordable (listing shot 3)</span></div></div></div>
+        <div class="phone"><div class="screen shot"><button class="shot-link" type="button" data-full="/assets/img/shot-upgrades.webp" aria-label="Enlarge drawn preview: the upgrades sheet"><picture><source srcset="/assets/img/shot-upgrades.webp" type="image/webp"><img src="/assets/img/shot-upgrades.png" alt="The upgrades sheet with three cards: fuel pump, pass machine and bus stops. Early look: a drawn preview, not a screenshot. The finished game may look different." loading="lazy" width="230" height="409"></picture></button></div><p class="shot-note">Early look: a drawn preview, not a screenshot. The finished game may look different.</p></div>
       </div>
     </div>
     <div class="feature reveal">
@@ -364,8 +360,7 @@
         <p>Watch riders step on at each stop and fill the seats. Collect and level up three buses: the quick Minibus, the balanced Midibus and the 60-rider Bendy bus. Buses are earned with coins, never sold for money.</p>
       </div>
       <div class="fphone">
-        <!-- GAP-SHOT-3: needs a real screenshot from the running game: the fleet screen with the Minibus, Midibus and Bendy, each with its seat map (listing shot 5). Swap this .shot-gap for the shot-link markup used on tinyterminal-site (picture with WebP, alt text, lazy, 230x409 slot). -->
-        <div class="phone"><div class="screen shot"><div class="shot-gap" role="img" aria-label="Screenshot placeholder: the fleet screen with the Minibus, Midibus and Bendy, each with its seat map (listing shot 5)"><b>Screenshot coming</b><span>the fleet screen with the Minibus, Midibus and Bendy, each with its seat map (listing shot 5)</span></div></div></div>
+        <div class="phone"><div class="screen shot"><button class="shot-link" type="button" data-full="/assets/img/shot-fleet.webp" aria-label="Enlarge drawn preview: the three buses"><picture><source srcset="/assets/img/shot-fleet.webp" type="image/webp"><img src="/assets/img/shot-fleet.png" alt="The Minibus, Midibus and Bendy bus seen from above, each with its seats. Early look: a drawn preview, not a screenshot. The finished game may look different." loading="lazy" width="230" height="409"></picture></button></div><p class="shot-note">Early look: a drawn preview, not a screenshot. The finished game may look different.</p></div>
       </div>
     </div>
     <div class="feature flip reveal">
@@ -375,8 +370,7 @@
         <p>Run full loops to open new wings with their own bays. Open a route to a second depot, Harbour Road, with a figure-of-eight road and a second loop to plan. Your first depot keeps paying a share of its income through your route.</p>
       </div>
       <div class="fphone">
-        <!-- GAP-SHOT-4: needs a real screenshot from the running game: Harbour Road Depot with both loops running (listing shot 6). Swap this .shot-gap for the shot-link markup used on tinyterminal-site (picture with WebP, alt text, lazy, 230x409 slot). -->
-        <div class="phone"><div class="screen shot"><div class="shot-gap" role="img" aria-label="Screenshot placeholder: Harbour Road Depot with both loops running (listing shot 6)"><b>Screenshot coming</b><span>Harbour Road Depot with both loops running (listing shot 6)</span></div></div></div>
+        <div class="phone"><div class="screen shot"><button class="shot-link" type="button" data-full="/assets/img/shot-harbour-road.webp" aria-label="Enlarge drawn preview: Harbour Road Depot"><picture><source srcset="/assets/img/shot-harbour-road.webp" type="image/webp"><img src="/assets/img/shot-harbour-road.png" alt="Harbour Road Depot: a figure-of-eight road with both loops running, six bays and dockside cranes behind. Early look: a drawn preview, not a screenshot. The finished game may look different." loading="lazy" width="230" height="409"></picture></button></div><p class="shot-note">Early look: a drawn preview, not a screenshot. The finished game may look different.</p></div>
       </div>
     </div>
 
@@ -471,6 +465,7 @@
   <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Image preview">
     <button class="lightbox-close" type="button" aria-label="Close">&times;</button>
     <img id="lightboxImg" src="" alt="">
+    <p class="shot-note">Early look: a drawn preview, not a screenshot. The finished game may look different.</p>
   </div>
   <script>(function(){
     var lb=document.getElementById('lightbox'),img=document.getElementById('lightboxImg'),last=null;
