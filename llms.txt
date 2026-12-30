@@ -1,35 +1,43 @@
 # Tiny Depot: Idle Bus Tycoon
 
-> Tiny Depot: Idle Bus Tycoon is a calm, top-down idle game: run a tiny bus depot, keep every bay busy and every bus on its loop. Free to play, with ads. Coming soon. A game by Ubersoft. Remove Ads is a one-time purchase. No account: your progress is saved on your phone.
+> Tiny Depot: Idle Bus Tycoon is a calm, top-down idle game: run a tiny bus depot, keep every bay busy and every bus on its loop. Free to play, with ads. Coming soon. A game by Ubersoft. Not out yet, so the site has no store link. Remove Ads is a one-time purchase, and there is nothing else to buy. No account: your progress is saved on your phone.
 
-## Website
+- Status: Coming soon. Not out yet; the site has no store link.
+- Platform: Android phones.
+- Price: Free to play, with ads. Remove Ads is a one-time purchase that turns off the full-screen ads, and your 12 daily boosts no longer need a video. No loot boxes, no paid skips and nothing else to buy.
+- Ads: Full-screen ads appear at natural breaks in play, never in your first minutes. An optional rewarded video gives a short coin boost, up to 12 a day.
+- Account and data: No accounts, no sign-in and no analytics in the game. Your progress is saved on your phone. We have no servers for the game.
+- Made by: Ubersoft LLC
+- Contact: support@ubersoft.pro (a person will reply)
 
-- [Home](https://tinydepot.app/): Run a tiny bus depot. Keep every bay busy and every bus on its loop. Every picture on the home page is marked: "Early look: a drawn preview, not a screenshot. The finished game may look different."
+### How it plays
+
+Riders wait at the stops around your loop road. A bus leaves its bay, picks them up at every stop, and comes back in under a minute. Then it needs fuel, a wash and a driver change before it can go out again. Every loop earns coins, with a bonus when no stop is kept waiting too long.
+
+### Features
+
+- Keep the bays moving: You'll usually have more buses than bays, so every minute a bus waits is a loop not run. Each bus needs fuel, a wash and a driver change in the bays before it can go out again.
+- Run the depot: Upgrade the bus stops, the pass machine, the fuel pump, the wash bay, the driver room and the dispatcher. Add lanes where the queue builds up, and watch every station get richer as it levels up.
+- Collect your buses: Watch riders step on at each stop and fill the seats. Collect and level up three buses: the quick Minibus, the balanced Midibus and the 60-rider Bendy bus.
+- Grow your depots: Run full loops to open new wings with their own bays. Open a route to a second depot, Harbour Road, with a figure-of-eight road and a second loop to plan.
+- In the game: 2 depots, 6 station types, 3 buses, 12 boosts a day.
+
+### Good to know
+
+- Why is one of my buses waiting? After a loop a bus needs fuel, a wash and a driver change before it can go out again, and you will usually have more buses than bays. Every minute a bus waits is a loop not run, so upgrade the stations that slow the bays down.
+- Remove Ads on a new phone: sign in to Google Play with the same Google account, then open the game and go to Settings → Restore purchases. You don't pay again.
+- Delete your data: uninstall the game, or clear its storage in Android settings. Nothing is stored on our side.
+- The pictures on the site: Early look: a drawn preview, not a screenshot. The finished game may look different.
+
+## Pages
+
+- [Home](https://tinydepot.app/): What the game is, how it plays, its features and the FAQ.
 - [Coming soon](https://tinydepot.app/download.html): Tiny Depot: Idle Bus Tycoon is free to play, with ads, and not out yet.
-- [FAQ](https://tinydepot.app/#faq): Why is one of my buses waiting? I bought Remove Ads. How do I get it on a new phone? Where is my progress saved? How do I change my ad privacy choices? How do I delete my data?
 
-## Features
+## Policies
 
-- [A calm, top-down idle game](https://tinydepot.app/#features): Riders wait at the stops around your loop road. A bus leaves its bay, picks them up at every stop, and comes back in under a minute. Then it needs fuel, a wash and a driver change before it can go out again. Every loop earns coins, with a bonus when no stop is kept waiting too long.
-- [Keep the bays moving](https://tinydepot.app/#features): You'll usually have more buses than bays, so every minute a bus waits is a loop not run. Each bus needs fuel, a wash and a driver change in the bays before it can go out again.
-- [Run the depot](https://tinydepot.app/#features): Upgrade the bus stops, the pass machine, the fuel pump, the wash bay, the driver room and the dispatcher. Add lanes where the queue builds up, and watch every station get richer as it levels up. At most three upgrade cards at a time, so the next step is always clear.
-- [Collect your buses](https://tinydepot.app/#features): Watch riders step on at each stop and fill the seats. Collect and level up three buses: the quick Minibus, the balanced Midibus and the 60-rider Bendy bus. Buses are earned with coins, never sold for money.
-- [Grow your depots](https://tinydepot.app/#features): Run full loops to open new wings with their own bays. Open a route to a second depot, Harbour Road, with a figure-of-eight road and a second loop to plan. Your first depot keeps paying a share of its income through your route.
-
-## Ads and purchases
-
-- [Free, with ads](https://tinydepot.app/#benefits): Full-screen ads appear at natural breaks in play, never in your first minutes. An optional rewarded video gives a short coin boost, up to 12 a day.
-- [One fair purchase](https://tinydepot.app/#benefits): Remove Ads is a one-time purchase that turns off the full-screen ads, and your 12 daily boosts no longer need a video. No loot boxes, no paid skips and nothing else to buy.
-- [No account, saved on your phone](https://tinydepot.app/#benefits): No accounts, no sign-in and no analytics in the game. Your progress is saved on your phone.
-- [Earns while you're away](https://tinydepot.app/#benefits): Your depot keeps earning while you are away, up to a time limit.
-- [Short calm sessions](https://tinydepot.app/#benefits): Check in a few times a day. No timers to wait on and no energy system.
-- [Buses earned, never sold](https://tinydepot.app/#benefits): The Minibus, the Midibus and the Bendy bus are earned with coins, never sold for money.
-
-## Support
-
-- [Email support@ubersoft.pro](mailto:support@ubersoft.pro): A person will reply.
-- [Privacy policy](https://tinydepot.app/privacy.html): What data the game and this website use, and why.
+- [Privacy policy](https://tinydepot.app/privacy.html): The game itself collects nothing about you. The only data that leaves your phone is what Google's ad service (AdMob) uses when the game requests or shows an ad. This website counts visits with GoatCounter, without cookies.
 
 ## Optional
 
-- [Ubersoft](https://ubersoft.pro): The company that makes Tiny Depot.
+- [Ubersoft](https://ubersoft.pro/): The company that makes Tiny Depot and the other Tiny Series games.
